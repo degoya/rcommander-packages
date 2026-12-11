@@ -1,0 +1,63 @@
+Package: rcommander
+Architecture: arm64
+Version: 0.37.0
+Priority: optional
+Section: utils
+Maintainer: DEGOYA.digital
+Installed-Size: 95971
+Depends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0
+Recommends: libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libwayland-client0, libwayland-egl1, libegl1, libvulkan1
+Filename: pool/main/r/rcommander/rcommander_0.37.0_arm64.deb
+Size: 44923738
+MD5sum: 196748348b70e92cb35fbc4f1cf0825f
+SHA1: f29c3e29d46ae7ce0db9824458bf6b26de7bd279
+SHA256: 17e6af63be4b074e881efcc3cc904c5a669c2cddef3f93bd331f13ed45a6c95a
+SHA512: e06d759d75999a51b73d327635002c64d10586d4c697f9a91c6453a68a8e3a0f8c4f3022546c18d355bef94f65d050e8bb40459eecfaedc61694a1b024673523
+Homepage: https://rcommander.net
+Description: Two-panel file manager with terminals, SSH and SFTP
+ rCommander is a two-panel file manager in the tradition of Total Commander. Each panel shows
+ a file list or a terminal; SSH servers sit in the drive bar, files are copied over SFTP and
+ FTP/FTPS, and a built-in MCP server offers every action to AI agents.
+
+Package: rcommander
+Architecture: arm64
+Version: 0.38.0
+Priority: optional
+Section: utils
+Maintainer: DEGOYA.digital
+Installed-Size: 95971
+Depends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0
+Recommends: libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libwayland-client0, libwayland-egl1, libegl1, libvulkan1
+Filename: pool/main/r/rcommander/rcommander_0.38.0_arm64.deb
+Size: 44934446
+MD5sum: 2bbf463870b4c4960e30c98b36f39c5c
+SHA1: 70f35d01c1d69bdf28aa37fc4a9223cb4c6f57e8
+SHA256: 1f0e6d24f454bc115e92cdad70f60cae24c450ebb9f207b59c315b38cddc23f4
+SHA512: 1d1f9499e8b3d566512cf0c35f9c47d13e69cc1a873d8686a221171b8439eb6c6f6c8c7c351f72b126a3676cc53223d8a65a67c4b9d9b5350bcd8636c0979791
+Homepage: https://rcommander.net
+Description: Two-panel file manager with terminals, SSH and SFTP
+ rCommander is a two-panel file manager in the tradition of Total Commander. Each panel shows
+ a file list or a terminal; SSH servers sit in the drive bar, files are copied over SFTP and
+ FTP/FTPS, and a built-in MCP server offers every action to AI agents.
+
+Package: rcommander
+Architecture: arm64
+Version: 0.39.0
+Priority: optional
+Section: utils
+Maintainer: DEGOYA.digital
+Installed-Size: 96101
+Depends: libc6 (>= 2.39), libgcc-s1, libxkbcommon0
+Recommends: libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libwayland-client0, libwayland-egl1, libegl1, libvulkan1
+Filename: pool/main/r/rcommander/rcommander_0.39.0_arm64.deb
+Size: 45000842
+MD5sum: 4969e7cc9e40a570f3dbfaa8fef71d79
+SHA1: 2a0c5450f7fa3b64ef8672adf5befb1388eb4de9
+SHA256: a38360fe27562ca7be65df98404bcced3a233313f556b2591b9cea093045c807
+SHA512: 07c63b4040a8b82e65764591c21c1bb78f4a04cf94d306e5245106458806ab1e69b821c6b9bbd1da0daa1789e7eb255a20a6e56dcb1032586d2a988873ca4077
+Homepage: https://rcommander.net
+Description: Two-panel file manager with terminals, SSH and SFTP
+ rCommander is a two-panel file manager in the tradition of Total Commander. Each panel shows
+ a file list or a terminal; SSH servers sit in the drive bar, files are copied over SFTP and
+ FTP/FTPS, and a built-in MCP server offers every action to AI agents.
+

@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 11 Dec 2026 19:00:24 +0000
+Description: rCommander packages
+Label: rCommander
+Origin: rCommander
+Suite: stable
+MD5Sum:
+ 5f84206b82fe386c0968fdd674ed8733             3165 main/binary-amd64/Packages
+ c888a514d8b4dcacdafc98bac66efb7c             1082 main/binary-amd64/Packages.gz
+ f6b909df6045a5c1de46dbf60111ad1a             3162 main/binary-arm64/Packages
+ 1b5c5e522317a988eebb1e4da62f65c0             1080 main/binary-arm64/Packages.gz
+SHA1:
+ cc013cf782fca30da877bc6e545aca556347803c             3165 main/binary-amd64/Packages
+ 8ef3379bb6dc11d9bb23ab07b85cc96b324f42f9             1082 main/binary-amd64/Packages.gz
+ 06ce773987824fcbd71daffe1ec049bcd2bd4b42             3162 main/binary-arm64/Packages
+ 33b9815d333426c0e56816cfade9a9f19cf1168e             1080 main/binary-arm64/Packages.gz
+SHA256:
+ 1268f8adda1722aae42f82fd01d0c87ffbd110270e755db87cee90cc981a3416             3165 main/binary-amd64/Packages
+ d43c09e919e9d26ec65a066db88670572330fae700048ffb321ef0a9cbec2caf             1082 main/binary-amd64/Packages.gz
+ db8f2f360d70f24b3eca9a913fc164b68711eff0d772ae4fe3096f0315c60d89             3162 main/binary-arm64/Packages
+ 8793f1f9448d6250c2f6ee1fd1c436d533285dd20fea8618fd60d5072800cb54             1080 main/binary-arm64/Packages.gz
+SHA512:
+ 9f347b7e19c8e6ee7aa76251529df74cfb884e77a671d98ebc9a91cd272163685ef1a4863f932cbe9adf4bce87253fc65a4bb30fefa1fa594cd540d6b08069d2             3165 main/binary-amd64/Packages
+ 0a7f2d35adb948c9d8db80add55752a52c2c4afc90f5b7a7f3c7e1cfcc2441b94357e93ce9a24a36a820766eef9bb8c31e27ad80835f96e65038e976a434127a             1082 main/binary-amd64/Packages.gz
+ 5afe3076cac3125c1d3c2a0083da881c1bf99ab11ecfe07fe9d21c9b7941c5b389e0d7595f0e8dadc51aa09d17461c3fb4a6f4bdc77124b527e5240a64ced4d4             3162 main/binary-arm64/Packages
+ 8c7e8fa7d1d01beb1e29f604232f2221f73e2d4c5a4a7960f2f2efcc4927275c6aac46d02f497a9adc3a9cc335889a18e3ff080e9d8eb762d22aaf2e0de35186             1080 main/binary-arm64/Packages.gz
