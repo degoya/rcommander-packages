@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 17 Dec 2026 02:18:55 +0000
+Description: rCommander packages
+Label: rCommander
+Origin: rCommander
+Suite: stable
+MD5Sum:
+ 771a5cf24a6d25ec801291af0c5d5175             3165 main/binary-amd64/Packages
+ 07a14b662ce48430f571983d064925e7             1085 main/binary-amd64/Packages.gz
+ 592053afbcb4c7e9fe0e17fc61b76c56             3162 main/binary-arm64/Packages
+ cb4aa475a2e715c4a8c69439038d845f             1086 main/binary-arm64/Packages.gz
+SHA1:
+ 6e39a8fca40b28615cfc658845d304cbafe62f30             3165 main/binary-amd64/Packages
+ 2950d191a252e26be7451c7314855d4e17f017f9             1085 main/binary-amd64/Packages.gz
+ 21781438c1dd51f192c58f8c05f6bfbb5d245b30             3162 main/binary-arm64/Packages
+ 910b72061f5c68578dbd242692490a66160fed1e             1086 main/binary-arm64/Packages.gz
+SHA256:
+ 21656be33aeb5ac52a30ea86a3c65d217201c1875f64a17aff5dce13b689621b             3165 main/binary-amd64/Packages
+ 716ccfdb02463146870579133beca5154661f198dd193868d56c9ade30a11d2b             1085 main/binary-amd64/Packages.gz
+ 32f4bf11f50d78a555080312dab335a1c5b75d208acdf9f5ba12b5a673466e6e             3162 main/binary-arm64/Packages
+ a7d444df159f3d0a0671ea06c371003e2a4356cc533674706eef0f8a13e7ee7b             1086 main/binary-arm64/Packages.gz
+SHA512:
+ 87462f07d208fad358a284c5b71905284bc9710129a8aa6b1e384358832aa33c428ff69a98d3a8075687ab55bd3be3b57d390d8ee5801823b00514fff1e8dae2             3165 main/binary-amd64/Packages
+ 781f7d196d7636d6500d0007805797bc9a3c8e67c5b4ae8a87b9b2412b2b382302c839e46a9246c3d3b84c95fbf53e49deb9101ae42d02ab0d8a5984230b2cda             1085 main/binary-amd64/Packages.gz
+ 12fe583366ff21e093f2636c843efb27a283a7800894851f4a1f9bf7cf8d12ffa606a834fb39e085796d35ddf3f62d59783c5cd42d75e5ebc944f94a8ae1fc70             3162 main/binary-arm64/Packages
+ 569af8a5856927a4a4dcd493f12bd6d28ab62dc2c55624c651ef51d49a2510e9ada5d40fb303eb5a75f7e308583e38b3fa3506cc3d5125833b960325214b2705             1086 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEVsz/2mScwWVHNYhQSPFtgfRMuH4FAmsjRo8ACgkQSPFtgfRM
+uH5+FBAAo8rln/je9VqZKdcnSspjFTF45QtB1APkzcZEmt0OHS+SduJCi/83H/Pr
+QC3Wo367vYGSPBmExY1IBLxZujKqUNPrbEY6uF+etY6nrecDEyzoADrzT6mqbvhn
+h6GcsCDiTCQf3MmiWMfoiMDzQQ6Fs3KDwtNOwIskkDvXcDD/lxV8hWDj3J9oC4/e
+9QhC1J5a1hjHZQXiv7JjAw9zVS4tEPDJb0ZZwK9iqaIoPqgr0noS+cC443LSC9k7
+3B0cnGiVF8AoGqOvicSZnuGqit042shdGiLEPwWDKTcXD4W08er0yL02p3sEZC+p
+9WgnsJkifxlTiDjrub0c2tqDhU8ail0ExdwjD6S78EElUb1zC0jQ5DvcwqA4Lv5T
+o3m/GL5HRyVYBitTYtxw2+LH1QWfGG1rmJKeCfjn24WfxWC1yjHXEVaNi735UtwA
+9BSahdMNEmBDvy1csrw6yo03LQzrL8QCS48d6/2m2TENNRnztQNNyxfKNPq+JsZ+
+NS24pFSYltjOI+S5M03WJKXIRaiPgJ0+hAUEDnF+pK9+472xd7IFFTs+qb3L9B/T
+zy9LKqYa1jesxAOB3WeDC8WXRz/Ol3+8hj129WtVAc0EUPr7f5eb0Q0D4WgdoYko
+4ua7+UdJoBX9zG1ubqhE2dll5NaXDAkSQ8tJO328+AO0gUixGCU=
+=C876
+-----END PGP SIGNATURE-----
